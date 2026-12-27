@@ -1,4 +1,4 @@
-"""Draw the last year of GitHub contributions as coffee beans (assets/brew.svg).
+"""Draw the last year of GitHub contributions as red tomoe (assets/brew.svg).
 
 Standard library only. Usage: python scripts/brew.py [username]
 """
@@ -10,7 +10,7 @@ import urllib.request
 
 USER = sys.argv[1] if len(sys.argv) > 1 else "XAFKTHECODER"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "brew.svg"
-ROAST = ["#2b1f18", "#7a4d2a", "#ab6d33", "#dc9c4f", "#ffd596"]
+SHADES = ["#34181d", "#8a1526", "#c41a2f", "#ff4d3d", "#ffb3a3"]
 
 
 def fetch(user):
@@ -50,7 +50,7 @@ def longest_streak(days):
 def render(days):
     first = days[0][0]
     offset = (first.weekday() + 1) % 7  # weeks start on Sunday
-    beans, months, last_month_x = [], [], -99
+    marks, months, last_month_x = [], [], -99
     for i, (day, count, level) in enumerate(days):
         col, row = divmod(i + offset, 7)
         x, y = 36 + col * 15, 100 + row * 15
@@ -58,28 +58,28 @@ def render(days):
             months.append(f'<text x="{x - 5}" y="82">{day:%b}</text>')
             last_month_x = x
         if not count:
-            beans.append(f'<circle cx="{x}" cy="{y}" r="3" fill="{ROAST[0]}"/>')
+            marks.append(f'<circle cx="{x}" cy="{y}" r="3" fill="{SHADES[0]}"/>')
             continue
-        beans.append(
-            f'<g transform="translate({x} {y}) rotate(35)"><g class="b" style="animation-delay:{col * .05:.2f}s">'
-            f'<ellipse rx="5.4" ry="7" fill="{ROAST[level]}"/>'
-            '<path d="M0-6Q2.6-2 0 0T0 6" fill="none" stroke="#17110e" stroke-width="1.4"/></g></g>')
+        marks.append(
+            f'<g transform="translate({x} {y}) rotate({(i * 47) % 360})"><g class="b" style="animation-delay:{col * .05:.2f}s">'
+            f'<g fill="{SHADES[level]}"><circle cy="1.5" r="5"/><path d="M5 1.5C5-6-1-9-8-6.5C-4-6-4.5-2-5 1.5Z"/></g>'
+            '<circle cy="1.5" r="1.5" fill="#12080a"/></g></g>')
     counts = [c for _, c, _ in days]
     stats = [(sum(counts), "contributions"), (sum(c > 0 for c in counts), "active days"),
              (longest_streak(days), "longest streak"), (max(counts), "best day")]
     foot = "".join(
-        f'<text x="{32 + i * 206}" y="258" font-size="34" font-weight="700" fill="#f7ecdc">{n}</text>'
-        f'<text x="{32 + i * 206}" y="284" font-size="18" fill="#cdb9a4">{label}</text>'
+        f'<text x="{32 + i * 206}" y="258" font-size="34" font-weight="700" fill="#f3e6e0">{n}</text>'
+        f'<text x="{32 + i * 206}" y="284" font-size="18" fill="#c9b0ab">{label}</text>'
         for i, (n, label) in enumerate(stats))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" width="860" height="310" role="img" aria-label="{stats[0][0]} contributions in the last year, {stats[1][0]} active days" font-family="ui-monospace,'Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace">
 <style>.b{{animation:drop .7s cubic-bezier(.2,.8,.2,1) backwards,glow 4s 3.5s ease-in-out infinite}}
 @keyframes drop{{from{{transform:translateY(-70px);opacity:0}}}}
 @keyframes glow{{50%{{opacity:.6}}}}
 @media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>
-<rect width="860" height="310" rx="14" fill="#17110e"/>
-<text x="32" y="46" font-size="21" fill="#e8b878">One bean for every active day</text>
-<g font-size="15" fill="#a08c7a">{"".join(months)}</g>
-{"".join(beans)}
+<rect width="860" height="310" rx="14" fill="#12080a"/>
+<text x="32" y="46" font-size="21" fill="#ff8d7c">One tomoe for every active day</text>
+<g font-size="15" fill="#b3938e">{"".join(months)}</g>
+{"".join(marks)}
 {foot}
 </svg>
 '''

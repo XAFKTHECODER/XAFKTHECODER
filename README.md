@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="XAFKTHECODER: turning caffeine into clean code. INSAT, Ben Arous, Tunisia.">
+  <img src="assets/hero.svg" width="100%" alt="XAFKTHECODER under a red moon: turning caffeine into clean code. INSAT, Ben Arous, Tunisia.">
 </p>
 
 I like hackathons, Python, and projects that do something you can see. Lately that means AI agents and voice tools built with friends, and machine learning practice in between.
@@ -20,16 +20,6 @@ AI agents that take a customer from first question to simulated payment, with fr
 
 **[Read the code](https://github.com/XAFKTHECODER/TechX-Hackathon)**
 
-## Roshambo Battle
-
-<p align="center">
-  <a href="https://github.com/XAFKTHECODER/Roshambo_Battle"><img src="assets/roshambo.gif" width="760" alt="Animated terminal showing three rounds of rock, paper, scissors: a win, a loss and a tie"></a>
-</p>
-
-Rock, paper, scissors in the terminal. Small, silly, and still fun.
-
-**[Play it](https://github.com/XAFKTHECODER/Roshambo_Battle)**
-
 ## Also brewing
 
 - **[ShopPulse](https://github.com/XAFKTHECODER/ShopPulse)** turns 1,000 generated transactions into revenue charts, with tests.
@@ -38,22 +28,22 @@ Rock, paper, scissors in the terminal. Small, silly, and still fun.
 ## What I use
 
 <p>
-  <img src="https://img.shields.io/badge/Python-17110e?style=for-the-badge&logo=python&logoColor=e8b878" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-17110e?style=for-the-badge&logo=fastapi&logoColor=e8b878" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Streamlit-17110e?style=for-the-badge&logo=streamlit&logoColor=e8b878" alt="Streamlit">
-  <img src="https://img.shields.io/badge/scikit--learn-17110e?style=for-the-badge&logo=scikitlearn&logoColor=e8b878" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/pandas-17110e?style=for-the-badge&logo=pandas&logoColor=e8b878" alt="pandas">
-  <img src="https://img.shields.io/badge/NumPy-17110e?style=for-the-badge&logo=numpy&logoColor=e8b878" alt="NumPy">
-  <img src="https://img.shields.io/badge/Jupyter-17110e?style=for-the-badge&logo=jupyter&logoColor=e8b878" alt="Jupyter">
-  <img src="https://img.shields.io/badge/pytest-17110e?style=for-the-badge&logo=pytest&logoColor=e8b878" alt="pytest">
-  <img src="https://img.shields.io/badge/JavaScript-17110e?style=for-the-badge&logo=javascript&logoColor=e8b878" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML-17110e?style=for-the-badge&logo=html5&logoColor=e8b878" alt="HTML">
-  <img src="https://img.shields.io/badge/Git-17110e?style=for-the-badge&logo=git&logoColor=e8b878" alt="Git">
+  <img src="https://img.shields.io/badge/Python-1a0a0d?style=for-the-badge&logo=python&logoColor=ff4d3d" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-1a0a0d?style=for-the-badge&logo=fastapi&logoColor=ff4d3d" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Streamlit-1a0a0d?style=for-the-badge&logo=streamlit&logoColor=ff4d3d" alt="Streamlit">
+  <img src="https://img.shields.io/badge/scikit--learn-1a0a0d?style=for-the-badge&logo=scikitlearn&logoColor=ff4d3d" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/pandas-1a0a0d?style=for-the-badge&logo=pandas&logoColor=ff4d3d" alt="pandas">
+  <img src="https://img.shields.io/badge/NumPy-1a0a0d?style=for-the-badge&logo=numpy&logoColor=ff4d3d" alt="NumPy">
+  <img src="https://img.shields.io/badge/Jupyter-1a0a0d?style=for-the-badge&logo=jupyter&logoColor=ff4d3d" alt="Jupyter">
+  <img src="https://img.shields.io/badge/pytest-1a0a0d?style=for-the-badge&logo=pytest&logoColor=ff4d3d" alt="pytest">
+  <img src="https://img.shields.io/badge/JavaScript-1a0a0d?style=for-the-badge&logo=javascript&logoColor=ff4d3d" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML-1a0a0d?style=for-the-badge&logo=html5&logoColor=ff4d3d" alt="HTML">
+  <img src="https://img.shields.io/badge/Git-1a0a0d?style=for-the-badge&logo=git&logoColor=ff4d3d" alt="Git">
 </p>
 
-## The last year, in coffee
+## The last year, under the red moon
 
-<img src="assets/brew.svg" width="100%" alt="Contribution chart for the last year, one coffee bean per active day">
+<img src="assets/brew.svg" width="100%" alt="Contribution chart for the last year, one red tomoe per active day">
 
 ## Say hi
 
