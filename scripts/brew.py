@@ -1,4 +1,4 @@
-"""Draw the last year of GitHub contributions as red tomoe (assets/brew.svg).
+"""Draw the last year of GitHub contributions as red tomoe (assets/tomoe-chart.svg).
 
 Standard library only. Usage: python scripts/brew.py [username]
 """
@@ -9,7 +9,7 @@ import sys
 import urllib.request
 
 USER = sys.argv[1] if len(sys.argv) > 1 else "XAFKTHECODER"
-OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "brew.svg"
+OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "tomoe-chart.svg"
 SHADES = ["#34181d", "#8a1526", "#c41a2f", "#ff4d3d", "#ffb3a3"]
 
 
