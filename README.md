@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="XAFKTHECODER under a red moon: turning caffeine into clean code. INSAT, Ben Arous, Tunisia.">
+  <img src="assets/hero.svg?v=2" width="100%" alt="XAFKTHECODER under a red moon: turning caffeine into clean code. INSAT, Ben Arous, Tunisia.">
 </p>
 
 I like hackathons, Python, and projects that do something you can see. Lately that means AI agents and voice tools built with friends, and machine learning practice in between.
 
 ## Rafiq
 
-<a href="https://github.com/Yassinehaddad33/rafiq"><img src="assets/rafiq.svg" width="100%" alt="Rafiq calling a patient, switching between Derja, French and English"></a>
+<a href="https://github.com/Yassinehaddad33/rafiq"><img src="assets/rafiq.svg?v=2" width="100%" alt="Rafiq calling a patient, switching between Derja, French and English"></a>
 
 A voice companion that checks in on patients between doctor visits, for people in Tunisia who struggle with small text and medical jargon. A safety check runs before any AI reply. Team project for HackNHeal 2026.
 
@@ -14,7 +14,7 @@ A voice companion that checks in on patients between doctor visits, for people i
 
 ## SoukSaaS
 
-<a href="https://github.com/XAFKTHECODER/TechX-Hackathon"><img src="assets/souksaas.svg" width="100%" alt="A message flows from prospect to gateway to sales agent to payment agent. Prompt injections are blocked and the owner approves sensitive payments."></a>
+<a href="https://github.com/XAFKTHECODER/TechX-Hackathon"><img src="assets/souksaas.svg?v=2" width="100%" alt="A message flows from prospect to gateway to sales agent to payment agent. Prompt injections are blocked and the owner approves sensitive payments."></a>
 
 AI agents that take a customer from first question to simulated payment, with fraud scoring, human approval and a hash-chained audit log. Built with a team in 14 hours at the TechX hackathon.
 
@@ -43,7 +43,7 @@ AI agents that take a customer from first question to simulated payment, with fr
 
 ## The last year, under the red moon
 
-<img src="assets/brew.svg" width="100%" alt="Contribution chart for the last year, one red tomoe per active day">
+<img src="assets/brew.svg?v=2" width="100%" alt="Contribution chart for the last year, one red tomoe per active day">
 
 ## Say hi
 
