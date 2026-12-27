@@ -1,0 +1,23 @@
+name: Brew contribution chart
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  brew:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/brew.py "${{ github.repository_owner }}"
+      - name: Commit if the chart changed
+        run: |
+          git diff --quiet -- assets/brew.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh contribution chart" -- assets/brew.svg
+          git push
